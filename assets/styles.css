@@ -7,7 +7,7 @@
   --accent-deep: #2E8B3C;
   --accent-bright: #8FD35A;
   --accent-soft: #E8F6E2;
-  --accent-text: #2E8B3C;
+  --accent-text: #256E30;
   --on-accent: #FFFFFF;
 
   --bg: #F7FAF5;
@@ -181,7 +181,7 @@ html[lang="ru"] [data-i18n="ru"] { display: revert; }
 .hero .updated {
   margin-top: 20px;
   font-size: 13px;
-  color: var(--text-3);
+  color: var(--text-2);
   font-weight: 600;
 }
 
@@ -216,7 +216,7 @@ main {
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--text-3);
+  color: var(--text-2);
 }
 .toc ol {
   margin: 0;
@@ -224,7 +224,7 @@ main {
   columns: 2;
   column-gap: 28px;
 }
-.toc li { margin: 5px 0; break-inside: avoid; }
+.toc ol li { margin: 5px 0; break-inside: avoid; }
 .toc a { color: var(--text-2); font-weight: 600; font-size: 15px; }
 .toc a:hover { color: var(--accent-text); }
 
@@ -254,7 +254,7 @@ main {
 .content p { margin: 0 0 14px; }
 .content ul { margin: 0 0 16px; padding-left: 22px; }
 .content li { margin: 7px 0; }
-.content li::marker { color: var(--accent); }
+.content section li::marker { color: var(--accent-text); }
 .content strong { font-weight: 700; }
 .content section { border-top: 1px solid var(--separator); padding-top: 6px; }
 .content section:first-of-type { border-top: 0; }
@@ -315,8 +315,8 @@ footer {
 }
 .footer-links a { color: var(--text-2); font-weight: 600; font-size: 15px; }
 .footer-links a:hover { color: var(--accent-text); }
-.footer-meta { color: var(--text-3); font-size: 13px; }
-.footer-meta a { color: var(--text-3); text-decoration: underline; }
+.footer-meta { color: var(--text-2); font-size: 13px; }
+.footer-meta a { color: var(--text-2); text-decoration: underline; }
 
 .btn {
   display: inline-flex;
@@ -363,7 +363,7 @@ footer {
   display: grid; place-items: center;
   margin-bottom: 16px;
 }
-.doc-card h3 { margin: 0 0 6px; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
+.doc-card h2 { margin: 0 0 6px; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
 .doc-card p { margin: 0; color: var(--text-2); font-size: 15px; }
 .doc-card .go { margin-top: 14px; color: var(--accent-text); font-weight: 700; font-size: 14px; }
 
